@@ -1,19 +1,19 @@
 {
-    "version": "0.10.1",
+    "version": "0.11.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Joessst-Dev/fft-cli/releases/download/v0.10.1/fft_0.10.1_windows_amd64.zip",
+            "url": "https://github.com/Joessst-Dev/fft-cli/releases/download/v0.11.0/fft_0.11.0_windows_amd64.zip",
             "bin": [
                 "fft.exe"
             ],
-            "hash": "a8f638f57b2897b203d1db487c26304ddfe9a4c5fc3232f6e0d59f6347d80d7b"
+            "hash": "c13cd0d6e2ee405a1433ebdd9ddba40288612e4ace21bacce090153e1c1945f3"
         },
         "arm64": {
-            "url": "https://github.com/Joessst-Dev/fft-cli/releases/download/v0.10.1/fft_0.10.1_windows_arm64.zip",
+            "url": "https://github.com/Joessst-Dev/fft-cli/releases/download/v0.11.0/fft_0.11.0_windows_arm64.zip",
             "bin": [
                 "fft.exe"
             ],
-            "hash": "9715f54285872ab0c51bed1395e0a6d3e51b529022c8cb46ed071fdf95304785"
+            "hash": "436bd79d96a08dddc90e44104f89042eabdeb21a88bdbdffb74e11b117dd400a"
         }
     },
     "homepage": "https://github.com/Joessst-Dev/fft-cli",
